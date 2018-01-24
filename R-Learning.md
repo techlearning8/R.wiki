@@ -9,5 +9,11 @@ install.packages(packages)}}}
 Navigate to data folder    
 Run the command to copy the data from dataworld site to data folder:     
 source('prep/DownloadData.r')
+### 
+Load the files:
+First add the package - readr
+`library(readr) `
+CSV file -
+`read_csv('FilePath')`
 
 
