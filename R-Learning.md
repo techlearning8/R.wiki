@@ -22,3 +22,7 @@ tomato`
 
 Excel file-
 `library(readxl)`
+Example:
+`library(readxl)  
+exlFileRead <- read_excel('data/ExcelExample.xlsx',sheet = 'Wine')  
+exlFileRead`  
