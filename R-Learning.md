@@ -20,3 +20,5 @@ Example:
 tomato <- read_csv('data/TomatoFirst.csv')  
 tomato`  
 
+Excel file-
+`library(readxl)`
