@@ -15,5 +15,8 @@ First add the package - readr
 `library(readr) `
 CSV file -
 `read_csv('FilePath')`
-
+Example:
+`library(readr)
+tomato <- read_csv('data/TomatoFirst.csv')
+tomato`
 
