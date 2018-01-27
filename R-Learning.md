@@ -26,3 +26,12 @@ Example:
 `library(readxl)  
 exlFileRead <- read_excel('data/ExcelExample.xlsx',sheet = 'Wine')  
 exlFileRead`  
+
+
+### FUnctions
+`sayhello <- function()  
+{
+    print('Hello! World')  
+}
+
+sayhello()`  
