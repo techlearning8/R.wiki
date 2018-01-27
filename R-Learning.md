@@ -28,7 +28,10 @@ exlFileRead <- read_excel('data/ExcelExample.xlsx',sheet = 'Wine')
 exlFileRead`  
 
 
-### FUnctions
+### Functions( Name of function<-function(argument){})
+
+***
+
 `sayhello <- function()  
 {
     print('Hello! World')  
