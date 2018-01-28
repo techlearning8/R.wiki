@@ -62,5 +62,6 @@ aes function creates the graph or color based up on dataset column  values
 
 > 6. Create split pane(graph) of all the cut value separately   
 `ggplot(diamonds, aes(x=carat, y=price, color=cut)) + geom_point() + facet_wrap( ~ cut)`
+![](C:\Users\mbal\Documents\All Backup Data\Self Learning\Safari\RProgramming\LiveJanuary2018-master\LiveJanuary2018-master\images_graph\Rplot.png)
 
 
