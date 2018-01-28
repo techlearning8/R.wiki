@@ -38,3 +38,15 @@ exlFileRead`
 }
 
 sayhello()`  
+
+How to create graph using ggplot2
+***
+> 1. Install package ggplot2 and load the dataset diamonds  
+`library(ggplot2)`  
+`data(diamonds, package='ggplot2')`  
+
+> 2. Set the cordinate(x and Y axis for graph with parameter)  
+`ggplot(diamonds, aes(x=carat, y=price))`  
+
+> 3.  Fill the measurement type in graph using this  
+`ggplot(diamonds, aes(x=carat, y=price)) + geom_point()`  
