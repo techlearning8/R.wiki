@@ -60,5 +60,7 @@ aes function creates the graph or color based up on dataset column  values
 > 5. If aes function is applied inside ggplot function, it will be applied for all column but if aes functiona is applied under geom_ then it will be applicable only for the argument under geom_(aes(argument))  
 `ggplot(diamonds, aes(x=carat, y=price)) + geom_point() + geom_smooth(aes(color=cut))`
 
+> 6. Create split pane(graph) of all the cut value separately   
+`ggplot(diamonds, aes(x=carat, y=price, color=cut)) + geom_point() + facet_wrap( ~ cut)`
 
 
