@@ -39,7 +39,7 @@ exlFileRead`
 
 sayhello()`  
 
-How to create graph using ggplot2
+### How to create graph using ggplot2
 ***
 > 1. Install package ggplot2 and load the dataset diamonds  
 `library(ggplot2)`  
