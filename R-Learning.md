@@ -57,4 +57,8 @@ aes function creates the graph or color based up on dataset column  values
 
 `ggplot(diamonds, aes(x=carat, y=price, color=cut)) + geom_point(aes(shape=cut))`
 
+> 5. If aes function is applied inside ggplot function, it will be applied for all column but if aes functiona is applied under geom_ then it will be applicable only for the argument under geom_(aes(argument))  
+`ggplot(diamonds, aes(x=carat, y=price)) + geom_point() + geom_smooth(aes(color=cut))`
+
+
 
