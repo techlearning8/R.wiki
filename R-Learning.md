@@ -67,7 +67,11 @@ aes function creates the graph or color based up on dataset column  values
 ### Creating histogram(Bar)
 ***
 **No need to mention the x-axis while creating histogram as y ordinates gets created automatically based up on frequency**  
-`ggplot(diamonds, aes(x=price)) + geom_histogram()`
+`ggplot(diamonds, aes(x=price)) + geom_histogram()`  
+
+**Creating histogram with diving the count(pointer) by 50 percent (e.g:- if distribution is 0,500,1000 and need to make 0,250,500,650,1000)**  
+`ggplot(diamonds, aes(x=price)) + geom_histogram(bins=50)`
+
 
 ### Creating density(Curve)  
 ***
