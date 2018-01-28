@@ -51,5 +51,10 @@ sayhello()`
 > 3.  Fill the measurement type in graph using this- geom_point() for drawing point  
 `ggplot(diamonds, aes(x=carat, y=price)) + geom_point()`  
 _Note: Remember ggplot2 is package but ggplot is function  _  
-aes function creates the graph or color based up on dataset column  values
+aes function creates the graph or color based up on dataset column  values  
+
+> 4. Color coded by cut column values and shape coded by cut of dataset
+
+`ggplot(diamonds, aes(x=carat, y=price, color=cut)) + geom_point(aes(shape=cut))`
+
 
