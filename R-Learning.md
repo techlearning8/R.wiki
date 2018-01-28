@@ -70,7 +70,10 @@ aes function creates the graph or color based up on dataset column  values
 `ggplot(diamonds, aes(x=price)) + geom_histogram()`  
 
 **Creating histogram with diving the count(pointer) by 50 percent (e.g:- if distribution is 0,500,1000 and need to make 0,250,500,650,1000)**  
-`ggplot(diamonds, aes(x=price)) + geom_histogram(bins=50)`
+`ggplot(diamonds, aes(x=price)) + geom_histogram(bins=50)`  
+
+**Fill the color based up on column- cut**  
+`ggplot(diamonds, aes(x=price)) + geom_histogram(bins=50, aes(fill=cut))`
 
 
 ### Creating density(Curve)  
