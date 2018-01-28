@@ -80,5 +80,5 @@ aes function creates the graph or color based up on dataset column  values
 ***
 
 `ggplot(diamonds, aes(x=price)) + geom_density()`  
-**All graph line color as red and fill as blue**
+**All graph line color as red and fill as blue**  
 `ggplot(diamonds, aes(x=price)) + geom_density(color='red', fill='blue')`
