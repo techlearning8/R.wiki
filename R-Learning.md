@@ -64,7 +64,12 @@ aes function creates the graph or color based up on dataset column  values
 `ggplot(diamonds, aes(x=carat, y=price, color=cut)) + geom_point() + facet_wrap( ~ cut)`
 
 
-### Creating histogram
+### Creating histogram(Bar)
 ***
 **No need to mention the x-axis while creating histogram as y ordinates gets created automatically based up on frequency**  
 `ggplot(diamonds, aes(x=price)) + geom_histogram()`
+
+### Creating density(Curve)  
+***
+
+`ggplot(diamonds, aes(x=price)) + geom_density()`
