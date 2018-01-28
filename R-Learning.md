@@ -48,5 +48,6 @@ sayhello()`
 > 2. Set the cordinate(x and Y axis for graph with parameter)  
 `ggplot(diamonds, aes(x=carat, y=price))`  
 
-> 3.  Fill the measurement type in graph using this  
+> 3.  Fill the measurement type in graph using this- geom_point() for drawing point  
 `ggplot(diamonds, aes(x=carat, y=price)) + geom_point()`  
+_Note: Remember ggplot2 is package but ggplot is function  _
